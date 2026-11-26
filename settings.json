@@ -1,0 +1,7 @@
+{
+    "files.encoding": "utf8",
+    "files.associations": { "*.hpp": "cpp" },
+    "editor.rulers": [120],
+    "C_Cpp.default.cppStandard": "c++17",
+    "files.exclude": { "build/*.o": true }
+}

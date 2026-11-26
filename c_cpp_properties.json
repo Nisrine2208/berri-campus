@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "Windows (MSYS2 UCRT64)",
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+            "includePath": ["${workspaceFolder}/src", "${workspaceFolder}/third_party"],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
